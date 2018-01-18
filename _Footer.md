@@ -1,3 +1,3 @@
-È disponibile la [versione Italiana del PolyGen Wiki]!
+È disponibile la [versione Italiana del Polygen Wiki]!
 
-[versione Italiana del PolyGen Wiki]: https://github.com/tajmone/Polygen/wiki "Vai al PolyGen Wiki in italiano"
+[versione Italiana del Polygen Wiki]: https://github.com/tajmone/Polygen/wiki "Vai al Polygen Wiki in italiano"
