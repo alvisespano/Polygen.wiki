@@ -35,6 +35,22 @@ PolyTools are __freeware__ applications and you are free to copy and redistribut
 
 PolyEscapist is a tool to convert Unicode strings to UTF-8 escaped strings for use in Polygen grammars. It uses a smart algorithm to match the escaping rules of Polygen and create optimized strings which can be pasted directly in your grammar source files, making it easy to write production rules containing Unicode characters.
 
+You can paste or type in the input field (multine supported), then click on the `CONVERT` button and the source Unicode string will be converted to a Polygen-compliant UTF-8 escaped string, and automatically copied into the clipboard:
+
+![PolyEscapist Screenshot][PolyEscapist screenshot]
+
+The string parser is smart and follows Polygen v1.0.6 rules:
+
+- Natively supported Ascii character are not escaped (except `£`<sup>1</sup>)
+- Characters which have a corresponding Polygen escape sequence are rendered as escape sequences (eg: `\r`, `\n`,<sup>2</sup> `\\`, `\"`, `\t`, etc.)
+- Everything else is Ascii-escaped to the equivalent UTF-8 bytes representation
+
+> __NOTE<sup>1</sup>__ — The pound sign (`£`) is considered by Polygen a valid character inside grammars strings, and will represent it in the output as character 163 — which would cause a parsing error in applications expecting UTF-8 input because byte 163 (0xA3) is not a valid Ascii character. Therefore, PolyEscapist will escape `£` to its UTF-8 representation ("`\194\163`").
+
+<!-- -->
+
+> __NOTE<sup>2</sup>__ — New line characters (EOL) in multiline strings will always be represented in the native OS EOL convention (on Windows: `CRLF` &#8594; "`\r\n`") because the input control in the interface (as well as the clipboard system functions) will handle EOL sequences natively, regardless of the EOL sequence in the original copied text.
+
 # Download Links
 
 These are the links to the latest precompiled binaries of PolyTools:
@@ -44,5 +60,7 @@ These are the links to the latest precompiled binaries of PolyTools:
 Currently, only Windows binaries are available. Linux binaries should be made available soon (need time to tweak the code and test it). As for macOS binaries, I'm looking for a solution.
 
 [PolyEscapist]: #polyescapist
+
+[PolyEscapist screenshot]: ./screenshot_PolyEscapist.gif "Screenshot of PolyEscapist in action"
 
 [download]: https://github.com/alvisespano/Polygen/raw/master/PolyTools-windows_2018-01-24.zip "Download latest release of PolyTools for Windows (precompiled binaries)"
