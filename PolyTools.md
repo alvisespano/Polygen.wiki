@@ -39,7 +39,7 @@ PolyEscapist is a tool to convert Unicode strings to UTF-8 escaped strings for u
 
 You can paste or type in the input field (multine supported), then click on the `CONVERT` button and the source Unicode string will be converted to a Polygen-compliant UTF-8 escaped string, and automatically copied into the clipboard:
 
-![PolyEscapist Screenshot][PolyEscapist screenshot]
+![PolyEscapist Screenshot][screenshot PolyEscapist]
 
 The string parser is smart and follows Polygen v1.0.6 rules:
 
@@ -63,6 +63,6 @@ Currently, only Windows binaries are available. Linux binaries should be made av
 
 [PolyEscapist]: #polyescapist
 
-[PolyEscapist screenshot]: ./screenshot_PolyEscapist.gif "Screenshot of PolyEscapist in action"
+[screenshot PolyEscapist]: ./screenshot_PolyEscapist.gif "Screenshot of PolyEscapist in action"
 
 [download]: https://github.com/alvisespano/Polygen/raw/master/PolyTools-windows_2018-01-24.zip "Download latest release of PolyTools for Windows (precompiled binaries)"
