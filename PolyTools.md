@@ -2,6 +2,8 @@
 
 A freeware collection of tools for working with Polygen.
 
+> __ITALIAN VERSION__: https://github.com/tajmone/Polygen/wiki/PolyTools
+
 -----
 
 **Table of Contents**
