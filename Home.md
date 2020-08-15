@@ -4,7 +4,8 @@ The Polygen Wiki aims to gather documentation, tips’n’tricks, and links to r
 
 # External Links
 
-- [www.polygen.org]
+- [www.polygen.org] — official website.
+- [Polygen PHP] — PHP (`>=5.6`) Implementation of Polygen by [Riccardo Bastianini], June 2020 (LGPL-3.0).
 
 ## Tutorials
 
@@ -16,8 +17,11 @@ The Polygen Wiki aims to gather documentation, tips’n’tricks, and links to r
 - [PHPPolygen]
 - [PolyGUI] (for Windows)
 
+<!---------------------------------------------------------------------------->
 
 [www.polygen.org]: http://www.polygen.org/ "Visit Polygen offical website (Italian)"
+
+[Polygen PHP]: https://github.com/RBastianini/polygen-php
 
 
 [Random text generation with Polygen]: http://massimomusante.blogspot.it/2009/10/random-text-generation-with-polygen.html "Polygen tutorial by Massimo Musante (in English)"
@@ -26,3 +30,9 @@ The Polygen Wiki aims to gather documentation, tips’n’tricks, and links to r
 [PHPPolygen]: https://www.phpclasses.org/package/4656-PHP-Generate-phrases-based-on-a-grammar-using-Polygen.html "PHPPolygen: Generate phrases based on a grammar using Polygen"
 
 [PolyGUI]: ./PolyGUI "View the Wiki page about 'PolyGUI'"
+
+<!-- people -->
+
+[Riccardo Bastianini]: https://github.com/RBastianini "View Riccardo Bastianini's GitHub profile"
+
+<!-- EOF -->
